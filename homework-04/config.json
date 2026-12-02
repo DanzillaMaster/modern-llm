@@ -1,0 +1,23 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset_id": "dair-ai/emotion",
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+  },
+  "train": {
+    "seed": 42,
+    "epochs": 1,
+    "batch_size": 16,
+    "lr": 2e-4,
+    "warmup_ratio": 0.05,
+    "max_length": 256,
+    "logging_steps": 10
+  },
+  "eval": {
+    "batch_size": 32,
+    "max_new_tokens": 4
+  }
+}

@@ -17,6 +17,8 @@ venv/
 *.pth
 *.ckpt
 *.safetensors
+*/outputs/adapter/
+*/outputs/checkpoints/
 
 # Экспорт чата курса
 ChatExport/
