@@ -1,0 +1,18 @@
+{
+ "name": "post_norm",
+ "params": 29920128,
+ "diverged_at": 1855,
+ "steps": 1855,
+ "train_tokens": 60784640,
+ "train_time_s": 2118.2268418839985,
+ "tokens_per_s": 28698.677018821603,
+ "peak_memory_mb": 7824.1201171875,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "val_loss": null,
+ "val_ppl": null,
+ "val_tokens": 1998848,
+ "test_loss": null,
+ "test_ppl": null,
+ "test_tokens": 1998848
+}

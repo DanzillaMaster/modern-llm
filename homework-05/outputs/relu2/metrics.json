@@ -1,0 +1,18 @@
+{
+ "name": "relu2",
+ "params": 29920512,
+ "diverged_at": null,
+ "steps": 3051,
+ "train_tokens": 99975168,
+ "train_time_s": 3729.6054999159915,
+ "tokens_per_s": 26815.496368640823,
+ "peak_memory_mb": 8006.37255859375,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "val_loss": 4.1512353938133995,
+ "val_ppl": 63.512414696008825,
+ "val_tokens": 1998848,
+ "test_loss": 4.161302322246989,
+ "test_ppl": 64.15501872684771,
+ "test_tokens": 1998848
+}

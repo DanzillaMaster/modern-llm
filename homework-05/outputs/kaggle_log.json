@@ -1,0 +1,234 @@
+[{"stream_name":"stdout","time":8.755542181,"data":"torch 2.11.0+cu130 cuda True\n"}
+,{"stream_name":"stdout","time":8.785167106,"data":"Tue Dec 15 15:22:41 2026       \n"}
+,{"stream_name":"stdout","time":8.785194383,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":8.7851992,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":8.785202824,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":8.785206413000001,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":8.78521145,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":8.785231309,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":8.785235486,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":8.830240113,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":8.830265536,"data":"| N/A   53C    P8             10W /   70W |       3MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":8.830269402,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":8.83027197,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":8.830274419,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":8.830276859,"data":"| N/A   56C    P8             12W /   70W |       3MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":8.830279287,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":8.830281717,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":8.830939057,"data":"\n"}
+,{"stream_name":"stdout","time":8.830955927,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":8.830958675,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":8.830961327,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":8.83096384,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":8.830966268,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":8.832495377,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":8.832505397,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stderr","time":14.771532601,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":84.033643104,"data":"{\n"}
+,{"stream_name":"stdout","time":84.033687258,"data":" \"tokens\": {\n"}
+,{"stream_name":"stdout","time":84.03369227,"data":"  \"train\": 100100979,\n"}
+,{"stream_name":"stdout","time":84.033696828,"data":"  \"val\": 2001492,\n"}
+,{"stream_name":"stdout","time":84.033700682,"data":"  \"test\": 2000276\n"}
+,{"stream_name":"stdout","time":84.033704446,"data":" },\n"}
+,{"stream_name":"stdout","time":84.033708375,"data":" \"docs\": {\n"}
+,{"stream_name":"stdout","time":84.033712337,"data":"  \"train\": 95912,\n"}
+,{"stream_name":"stdout","time":84.033716696,"data":"  \"val\": 1933,\n"}
+,{"stream_name":"stdout","time":84.033720558,"data":"  \"test\": 1777\n"}
+,{"stream_name":"stdout","time":84.033724316,"data":" },\n"}
+,{"stream_name":"stdout","time":84.033728043,"data":" \"docs_read\": 100352,\n"}
+,{"stream_name":"stdout","time":84.033732342,"data":" \"dataset\": \"HuggingFaceFW/fineweb-edu/sample-10BT\"\n"}
+,{"stream_name":"stdout","time":84.0337366,"data":"}\n"}
+,{"stream_name":"stdout","time":92.321204767,"data":"[post_norm] 29,920,128 params on cuda\n"}
+,{"stream_name":"stdout","time":92.321579969,"data":"[baseline] 29,920,512 params on cuda\n"}
+,{"stream_name":"stdout","time":102.637058797,"data":"[baseline] step 0 loss 10.9088 grad 4.91 2s\n"}
+,{"stream_name":"stdout","time":102.715881516,"data":"[post_norm] step 0 loss 10.9392 grad 0.50 1s\n"}
+,{"stream_name":"stdout","time":209.404479668,"data":"[baseline] step 100 loss 6.8256 grad 0.78 108s\n"}
+,{"stream_name":"stdout","time":218.405696107,"data":"[post_norm] step 100 loss 7.8132 grad 0.26 117s\n"}
+,{"stream_name":"stdout","time":317.000147489,"data":"[baseline] step 200 loss 6.0004 grad 0.49 216s\n"}
+,{"stream_name":"stdout","time":334.871674999,"data":"[post_norm] step 200 loss 7.6921 grad 0.26 233s\n"}
+,{"stream_name":"stdout","time":432.930710222,"data":"[baseline] step 300 loss 5.5455 grad 0.44 324s\n"}
+,{"stream_name":"stdout","time":458.538272834,"data":"[post_norm] step 300 loss 7.6510 grad 0.20 348s\n"}
+,{"stream_name":"stdout","time":540.667955582,"data":"[baseline] step 400 loss 5.2671 grad 0.49 431s\n"}
+,{"stream_name":"stdout","time":572.993838074,"data":"[post_norm] step 400 loss 7.5764 grad 0.18 463s\n"}
+,{"stream_name":"stdout","time":656.582626044,"data":"[baseline] step 500 loss 5.1090 grad 0.48 539s\n"}
+,{"stream_name":"stdout","time":695.471476332,"data":"[post_norm] step 500 loss 7.5853 grad 0.19 577s\n"}
+,{"stream_name":"stdout","time":764.389963518,"data":"[baseline] step 600 loss 5.1248 grad 0.42 647s\n"}
+,{"stream_name":"stdout","time":809.606805184,"data":"[post_norm] step 600 loss 7.7145 grad 0.18 691s\n"}
+,{"stream_name":"stdout","time":872.133055292,"data":"[baseline] step 700 loss 4.9409 grad 0.48 755s\n"}
+,{"stream_name":"stdout","time":923.509202649,"data":"[post_norm] step 700 loss 7.6934 grad 0.21 805s\n"}
+,{"stream_name":"stdout","time":988.088315563,"data":"[baseline] step 800 loss 4.8019 grad 0.47 862s\n"}
+,{"stream_name":"stdout","time":1045.785047485,"data":"[post_norm] step 800 loss 7.6326 grad 0.17 919s\n"}
+,{"stream_name":"stdout","time":1095.870801833,"data":"[baseline] step 900 loss 4.8087 grad 0.46 970s\n"}
+,{"stream_name":"stdout","time":1159.712672946,"data":"[post_norm] step 900 loss 7.7221 grad 0.14 1032s\n"}
+,{"stream_name":"stdout","time":1211.811957584,"data":"[baseline] step 1000 loss 4.6659 grad 0.46 1078s\n"}
+,{"stream_name":"stdout","time":1282.086899315,"data":"[post_norm] step 1000 loss 7.6377 grad 0.16 1146s\n"}
+,{"stream_name":"stdout","time":1319.639498089,"data":"[baseline] step 1100 loss 4.6268 grad 0.43 1186s\n"}
+,{"stream_name":"stdout","time":1395.730347735,"data":"[post_norm] step 1100 loss 7.6898 grad 0.16 1260s\n"}
+,{"stream_name":"stdout","time":1427.442901876,"data":"[baseline] step 1200 loss 4.5588 grad 0.46 1294s\n"}
+,{"stream_name":"stdout","time":1509.562000886,"data":"[post_norm] step 1200 loss 7.6789 grad 0.22 1374s\n"}
+,{"stream_name":"stdout","time":1543.415853398,"data":"[baseline] step 1300 loss 4.6180 grad 0.44 1401s\n"}
+,{"stream_name":"stdout","time":1631.967255968,"data":"[post_norm] step 1300 loss 7.6760 grad 0.14 1488s\n"}
+,{"stream_name":"stdout","time":1651.249779459,"data":"[baseline] step 1400 loss 4.4822 grad 0.46 1509s\n"}
+,{"stream_name":"stdout","time":1745.743997201,"data":"[post_norm] step 1400 loss 7.6453 grad 0.14 1601s\n"}
+,{"stream_name":"stdout","time":1767.127849175,"data":"[baseline] step 1500 loss 4.4537 grad 0.44 1617s\n"}
+,{"stream_name":"stdout","time":1868.259320534,"data":"[post_norm] step 1500 loss 7.6914 grad 0.13 1715s\n"}
+,{"stream_name":"stdout","time":1874.950739515,"data":"[baseline] step 1600 loss 4.3052 grad 0.43 1725s\n"}
+,{"stream_name":"stdout","time":1982.101671579,"data":"[post_norm] step 1600 loss 7.6828 grad 0.12 1829s\n"}
+,{"stream_name":"stdout","time":1982.786547453,"data":"[baseline] step 1700 loss 4.3799 grad 0.44 1833s\n"}
+,{"stream_name":"stdout","time":2095.963725943,"data":"[post_norm] step 1700 loss 7.6799 grad 0.15 1943s\n"}
+,{"stream_name":"stdout","time":2098.682441761,"data":"[baseline] step 1800 loss 4.3113 grad 0.43 1940s\n"}
+,{"stream_name":"stdout","time":2206.431545055,"data":"[baseline] step 1900 loss 4.3050 grad 0.45 2048s\n"}
+,{"stream_name":"stdout","time":2218.417067797,"data":"[post_norm] step 1800 loss 7.6036 grad 0.13 2057s\n"}
+,{"stream_name":"stdout","time":2280.985289289,"data":"[post_norm] loss is not finite at step 1855\n"}
+,{"stream_name":"stdout","time":2280.986836788,"data":"[post_norm] {\"name\": \"post_norm\", \"params\": 29920128, \"diverged_at\": 1855, \"steps\": 1855, \"train_tokens\": 60784640, \"train_time_s\": 2118.2268418839985, \"tokens_per_s\": 28698.677018821603, \"peak_memory_mb\": 7824.1201171875, \"device\": \"Tesla T4\", \"torch\": \"2.11.0+cu130\", \"val_loss\": null, \"val_ppl\": null, \"val_tokens\": 1998848, \"test_loss\": null, \"test_ppl\": null, \"test_tokens\": 1998848}\n"}
+,{"stream_name":"stdout","time":2287.432779522,"data":"[layernorm] 29,925,504 params on cuda\n"}
+,{"stream_name":"stdout","time":2297.534009843,"data":"[layernorm] step 0 loss 10.9078 grad 4.90 1s\n"}
+,{"stream_name":"stdout","time":2322.678025453,"data":"[baseline] step 2000 loss 4.3254 grad 0.45 2156s\n"}
+,{"stream_name":"stdout","time":2413.399950842,"data":"[layernorm] step 100 loss 6.8263 grad 0.69 117s\n"}
+,{"stream_name":"stdout","time":2431.076481626,"data":"[baseline] step 2100 loss 4.2923 grad 0.45 2265s\n"}
+,{"stream_name":"stdout","time":2528.577553601,"data":"[layernorm] step 200 loss 5.9972 grad 0.44 232s\n"}
+,{"stream_name":"stdout","time":2539.123550503,"data":"[baseline] step 2200 loss 4.2370 grad 0.45 2373s\n"}
+,{"stream_name":"stdout","time":2652.24259973,"data":"[layernorm] step 300 loss 5.5533 grad 0.55 347s\n"}
+,{"stream_name":"stdout","time":2655.248625877,"data":"[baseline] step 2300 loss 4.2166 grad 0.46 2481s\n"}
+,{"stream_name":"stdout","time":2763.264508209,"data":"[baseline] step 2400 loss 4.1435 grad 0.46 2589s\n"}
+,{"stream_name":"stdout","time":2767.345938285,"data":"[layernorm] step 400 loss 5.2675 grad 0.46 463s\n"}
+,{"stream_name":"stdout","time":2879.586129101,"data":"[baseline] step 2500 loss 4.2265 grad 0.46 2697s\n"}
+,{"stream_name":"stdout","time":2891.27662851,"data":"[layernorm] step 500 loss 5.0969 grad 0.43 578s\n"}
+,{"stream_name":"stdout","time":2987.586294855,"data":"[baseline] step 2600 loss 4.1491 grad 0.47 2805s\n"}
+,{"stream_name":"stdout","time":3005.994897814,"data":"[layernorm] step 600 loss 5.1078 grad 0.41 693s\n"}
+,{"stream_name":"stdout","time":3095.492893711,"data":"[baseline] step 2700 loss 4.1560 grad 0.46 2913s\n"}
+,{"stream_name":"stdout","time":3120.655846508,"data":"[layernorm] step 700 loss 4.9091 grad 0.45 807s\n"}
+,{"stream_name":"stdout","time":3211.580920488,"data":"[baseline] step 2800 loss 4.1731 grad 0.48 3021s\n"}
+,{"stream_name":"stdout","time":3243.9455123,"data":"[layernorm] step 800 loss 4.7671 grad 0.44 922s\n"}
+,{"stream_name":"stdout","time":3319.405576721,"data":"[baseline] step 2900 loss 4.1831 grad 0.46 3128s\n"}
+,{"stream_name":"stdout","time":3358.612032525,"data":"[layernorm] step 900 loss 4.7792 grad 0.44 1037s\n"}
+,{"stream_name":"stdout","time":3435.588055585,"data":"[baseline] step 3000 loss 4.0802 grad 0.49 3236s\n"}
+,{"stream_name":"stdout","time":3481.980033559,"data":"[layernorm] step 1000 loss 4.6547 grad 0.46 1151s\n"}
+,{"stream_name":"stdout","time":3539.416679368,"data":"[baseline] {\"name\": \"baseline\", \"params\": 29920512, \"diverged_at\": null, \"steps\": 3051, \"train_tokens\": 99975168, \"train_time_s\": 3290.3729995689937, \"tokens_per_s\": 30392.132120593382, \"peak_memory_mb\": 7844.53857421875, \"device\": \"Tesla T4\", \"torch\": \"2.11.0+cu130\", \"val_loss\": 4.184459947171758, \"val_ppl\": 65.65803253403276, \"val_tokens\": 1998848, \"test_loss\": 4.195760920399525, \"test_ppl\": 66.40424069951031, \"test_tokens\": 1998848}\n"}
+,{"stream_name":"stdout","time":3543.748254863,"data":"[qk_norm] 29,920,548 params on cuda\n"}
+,{"stream_name":"stdout","time":3553.965810851,"data":"[qk_norm] step 0 loss 10.9070 grad 4.62 1s\n"}
+,{"stream_name":"stdout","time":3596.623951028,"data":"[layernorm] step 1100 loss 4.6094 grad 0.45 1266s\n"}
+,{"stream_name":"stdout","time":3669.660738367,"data":"[qk_norm] step 100 loss 6.8239 grad 0.60 117s\n"}
+,{"stream_name":"stdout","time":3711.370393625,"data":"[layernorm] step 1200 loss 4.5611 grad 0.47 1381s\n"}
+,{"stream_name":"stdout","time":3785.424493048,"data":"[qk_norm] step 200 loss 5.9852 grad 0.47 233s\n"}
+,{"stream_name":"stdout","time":3834.640893202,"data":"[layernorm] step 1300 loss 4.6084 grad 0.45 1495s\n"}
+,{"stream_name":"stdout","time":3909.610943096,"data":"[qk_norm] step 300 loss 5.5310 grad 0.45 349s\n"}
+,{"stream_name":"stdout","time":3949.321783417,"data":"[layernorm] step 1400 loss 4.4734 grad 0.46 1610s\n"}
+,{"stream_name":"stdout","time":4025.336952925,"data":"[qk_norm] step 400 loss 5.2387 grad 0.47 464s\n"}
+,{"stream_name":"stdout","time":4072.493748509,"data":"[layernorm] step 1500 loss 4.4511 grad 0.45 1724s\n"}
+,{"stream_name":"stdout","time":4149.3585374,"data":"[qk_norm] step 500 loss 5.0726 grad 0.44 580s\n"}
+,{"stream_name":"stdout","time":4187.11077418,"data":"[layernorm] step 1600 loss 4.3018 grad 0.44 1839s\n"}
+,{"stream_name":"stdout","time":4265.065669796,"data":"[qk_norm] step 600 loss 5.0543 grad 0.43 696s\n"}
+,{"stream_name":"stdout","time":4301.84373589,"data":"[layernorm] step 1700 loss 4.3791 grad 0.44 1954s\n"}
+,{"stream_name":"stdout","time":4380.548415916,"data":"[qk_norm] step 700 loss 4.8499 grad 0.50 811s\n"}
+,{"stream_name":"stdout","time":4425.033825197,"data":"[layernorm] step 1800 loss 4.3155 grad 0.44 2068s\n"}
+,{"stream_name":"stdout","time":4504.600925789,"data":"[qk_norm] step 800 loss 4.6917 grad 0.46 927s\n"}
+,{"stream_name":"stdout","time":4539.789034793,"data":"[layernorm] step 1900 loss 4.3031 grad 0.46 2183s\n"}
+,{"stream_name":"stdout","time":4620.181370108,"data":"[qk_norm] step 900 loss 4.7155 grad 0.42 1042s\n"}
+,{"stream_name":"stdout","time":4663.063531033,"data":"[layernorm] step 2000 loss 4.3246 grad 0.46 2298s\n"}
+,{"stream_name":"stdout","time":4744.125684518,"data":"[qk_norm] step 1000 loss 4.5987 grad 0.45 1158s\n"}
+,{"stream_name":"stdout","time":4778.003021846,"data":"[layernorm] step 2100 loss 4.2919 grad 0.44 2413s\n"}
+,{"stream_name":"stdout","time":4859.677843051,"data":"[qk_norm] step 1100 loss 4.5543 grad 0.44 1273s\n"}
+,{"stream_name":"stdout","time":4892.948339025,"data":"[layernorm] step 2200 loss 4.2374 grad 0.46 2528s\n"}
+,{"stream_name":"stdout","time":4975.135103691,"data":"[qk_norm] step 1200 loss 4.4919 grad 0.43 1389s\n"}
+,{"stream_name":"stdout","time":5016.174161847,"data":"[layernorm] step 2300 loss 4.2171 grad 0.46 2642s\n"}
+,{"stream_name":"stdout","time":5098.979840163,"data":"[qk_norm] step 1300 loss 4.5592 grad 0.44 1504s\n"}
+,{"stream_name":"stdout","time":5130.973050972,"data":"[layernorm] step 2400 loss 4.1441 grad 0.47 2757s\n"}
+,{"stream_name":"stdout","time":5214.563748179,"data":"[qk_norm] step 1400 loss 4.4267 grad 0.42 1620s\n"}
+,{"stream_name":"stdout","time":5254.625715528,"data":"[layernorm] step 2500 loss 4.2300 grad 0.47 2872s\n"}
+,{"stream_name":"stdout","time":5338.416146998,"data":"[qk_norm] step 1500 loss 4.4069 grad 0.43 1735s\n"}
+,{"stream_name":"stdout","time":5369.287032858,"data":"[layernorm] step 2600 loss 4.1564 grad 0.46 2987s\n"}
+,{"stream_name":"stdout","time":5453.777839158,"data":"[qk_norm] step 1600 loss 4.2652 grad 0.42 1851s\n"}
+,{"stream_name":"stdout","time":5483.999400622,"data":"[layernorm] step 2700 loss 4.1517 grad 0.47 3101s\n"}
+,{"stream_name":"stdout","time":5569.266648555,"data":"[qk_norm] step 1700 loss 4.3377 grad 0.44 1966s\n"}
+,{"stream_name":"stdout","time":5607.642490494,"data":"[layernorm] step 2800 loss 4.1768 grad 0.48 3216s\n"}
+,{"stream_name":"stdout","time":5693.275814402,"data":"[qk_norm] step 1800 loss 4.2699 grad 0.43 2082s\n"}
+,{"stream_name":"stdout","time":5722.609234578,"data":"[layernorm] step 2900 loss 4.1825 grad 0.47 3331s\n"}
+,{"stream_name":"stdout","time":5808.672761272,"data":"[qk_norm] step 1900 loss 4.2710 grad 0.44 2197s\n"}
+,{"stream_name":"stdout","time":5845.894776209,"data":"[layernorm] step 3000 loss 4.0802 grad 0.48 3446s\n"}
+,{"stream_name":"stdout","time":5932.541690628,"data":"[qk_norm] step 2000 loss 4.2788 grad 0.43 2312s\n"}
+,{"stream_name":"stdout","time":5955.938346629,"data":"[layernorm] {\"name\": \"layernorm\", \"params\": 29925504, \"diverged_at\": null, \"steps\": 3051, \"train_tokens\": 99975168, \"train_time_s\": 3503.52546123604, \"tokens_per_s\": 28546.55051558905, \"peak_memory_mb\": 7689.63330078125, \"device\": \"Tesla T4\", \"torch\": \"2.11.0+cu130\", \"val_loss\": 4.185699844946627, \"val_ppl\": 65.73949227291246, \"val_tokens\": 1998848, \"test_loss\": 4.196917682397561, \"test_ppl\": 66.48109904649708, \"test_tokens\": 1998848}\n"}
+,{"stream_name":"stdout","time":5960.095659217,"data":"[relu2] 29,920,512 params on cuda\n"}
+,{"stream_name":"stdout","time":5970.860487046,"data":"[relu2] step 0 loss 10.9008 grad 7.32 1s\n"}
+,{"stream_name":"stdout","time":6048.637470022,"data":"[qk_norm] step 2100 loss 4.2554 grad 0.42 2429s\n"}
+,{"stream_name":"stdout","time":6095.282862503,"data":"[relu2] step 100 loss 6.7961 grad 0.58 126s\n"}
+,{"stream_name":"stdout","time":6164.410050466,"data":"[qk_norm] step 2200 loss 4.2013 grad 0.43 2544s\n"}
+,{"stream_name":"stdout","time":6218.497544783,"data":"[relu2] step 200 loss 5.9738 grad 0.54 249s\n"}
+,{"stream_name":"stdout","time":6288.470142017,"data":"[qk_norm] step 2300 loss 4.1898 grad 0.43 2660s\n"}
+,{"stream_name":"stdout","time":6349.984947426,"data":"[relu2] step 300 loss 5.5232 grad 0.49 372s\n"}
+,{"stream_name":"stdout","time":6404.070937517,"data":"[qk_norm] step 2400 loss 4.1053 grad 0.44 2776s\n"}
+,{"stream_name":"stdout","time":6472.542436092,"data":"[relu2] step 400 loss 5.2326 grad 0.50 494s\n"}
+,{"stream_name":"stdout","time":6528.19748958,"data":"[qk_norm] step 2500 loss 4.1944 grad 0.45 2891s\n"}
+,{"stream_name":"stdout","time":6604.066575791,"data":"[relu2] step 500 loss 5.0788 grad 0.55 617s\n"}
+,{"stream_name":"stdout","time":6643.9392105,"data":"[qk_norm] step 2600 loss 4.1209 grad 0.44 3007s\n"}
+,{"stream_name":"stdout","time":6726.186878782,"data":"[relu2] step 600 loss 5.0671 grad 0.51 739s\n"}
+,{"stream_name":"stdout","time":6759.511946078,"data":"[qk_norm] step 2700 loss 4.1211 grad 0.45 3122s\n"}
+,{"stream_name":"stdout","time":6848.374269257,"data":"[relu2] step 700 loss 4.8476 grad 0.47 861s\n"}
+,{"stream_name":"stdout","time":6883.589477329,"data":"[qk_norm] step 2800 loss 4.1423 grad 0.45 3238s\n"}
+,{"stream_name":"stdout","time":6979.327119899,"data":"[relu2] step 800 loss 4.6973 grad 0.51 983s\n"}
+,{"stream_name":"stdout","time":6999.162057612,"data":"[qk_norm] step 2900 loss 4.1463 grad 0.44 3354s\n"}
+,{"stream_name":"stdout","time":7101.390465254,"data":"[relu2] step 900 loss 4.7216 grad 0.50 1105s\n"}
+,{"stream_name":"stdout","time":7123.283940937,"data":"[qk_norm] step 3000 loss 4.0498 grad 0.46 3469s\n"}
+,{"stream_name":"stdout","time":7232.380299176,"data":"[relu2] step 1000 loss 4.5946 grad 0.47 1227s\n"}
+,{"stream_name":"stdout","time":7232.444002908,"data":"[qk_norm] {\"name\": \"qk_norm\", \"params\": 29920548, \"diverged_at\": null, \"steps\": 3051, \"train_tokens\": 99975168, \"train_time_s\": 3527.2102922959916, \"tokens_per_s\": 28354.238452920377, \"peak_memory_mb\": 8065.1689453125, \"device\": \"Tesla T4\", \"torch\": \"2.11.0+cu130\", \"val_loss\": 4.154361369179898, \"val_ppl\": 63.71126357624138, \"val_tokens\": 1998848, \"test_loss\": 4.164726107824044, \"test_ppl\": 64.3750482066023, \"test_tokens\": 1998848}\n"}
+,{"stream_name":"stdout","time":7236.697716899,"data":"[muon] 29,920,512 params on cuda\n"}
+,{"stream_name":"stdout","time":7246.466623158,"data":"[muon] step 0 loss 10.9088 grad 4.91 1s\n"}
+,{"stream_name":"stdout","time":7354.078108733,"data":"[relu2] step 1100 loss 4.5590 grad 0.52 1349s\n"}
+,{"stream_name":"stdout","time":7359.649661663,"data":"[muon] step 100 loss 6.8682 grad 2.08 115s\n"}
+,{"stream_name":"stdout","time":7472.872896188,"data":"[muon] step 200 loss 6.0841 grad 1.18 228s\n"}
+,{"stream_name":"stdout","time":7476.023935059,"data":"[relu2] step 1200 loss 4.5095 grad 0.51 1470s\n"}
+,{"stream_name":"stdout","time":7594.185988111,"data":"[muon] step 300 loss 5.5057 grad 1.30 341s\n"}
+,{"stream_name":"stdout","time":7607.010453669,"data":"[relu2] step 1300 loss 4.5687 grad 0.55 1592s\n"}
+,{"stream_name":"stdout","time":7707.326501374,"data":"[muon] step 400 loss 5.1649 grad 0.95 454s\n"}
+,{"stream_name":"stdout","time":7729.024236512,"data":"[relu2] step 1400 loss 4.4226 grad 0.52 1714s\n"}
+,{"stream_name":"stdout","time":7828.508701242,"data":"[muon] step 500 loss 4.9766 grad 0.81 567s\n"}
+,{"stream_name":"stdout","time":7859.75368616,"data":"[relu2] step 1500 loss 4.4027 grad 0.49 1836s\n"}
+,{"stream_name":"stdout","time":7941.598263108,"data":"[muon] step 600 loss 4.9763 grad 0.72 680s\n"}
+,{"stream_name":"stdout","time":7981.818545844,"data":"[relu2] step 1600 loss 4.2665 grad 0.49 1958s\n"}
+,{"stream_name":"stdout","time":8054.721198342,"data":"[muon] step 700 loss 4.7778 grad 0.88 793s\n"}
+,{"stream_name":"stdout","time":8103.934065178,"data":"[relu2] step 1700 loss 4.3384 grad 0.63 2080s\n"}
+,{"stream_name":"stdout","time":8175.883799363,"data":"[muon] step 800 loss 4.6115 grad 0.79 906s\n"}
+,{"stream_name":"stdout","time":8234.631359636,"data":"[relu2] step 1800 loss 4.2640 grad 0.47 2202s\n"}
+,{"stream_name":"stdout","time":8288.750642078,"data":"[muon] step 900 loss 4.6196 grad 0.71 1019s\n"}
+,{"stream_name":"stdout","time":8356.697243082,"data":"[relu2] step 1900 loss 4.2675 grad 0.51 2324s\n"}
+,{"stream_name":"stdout","time":8409.866928174,"data":"[muon] step 1000 loss 4.4981 grad 0.80 1132s\n"}
+,{"stream_name":"stdout","time":8487.902211419,"data":"[relu2] step 2000 loss 4.2856 grad 0.52 2446s\n"}
+,{"stream_name":"stdout","time":8522.886581177,"data":"[muon] step 1100 loss 4.4672 grad 0.81 1245s\n"}
+,{"stream_name":"stdout","time":8610.045542769,"data":"[relu2] step 2100 loss 4.2463 grad 0.51 2568s\n"}
+,{"stream_name":"stdout","time":8635.600455778,"data":"[muon] step 1200 loss 4.4117 grad 0.80 1358s\n"}
+,{"stream_name":"stdout","time":8732.235018028,"data":"[relu2] step 2200 loss 4.1939 grad 0.50 2690s\n"}
+,{"stream_name":"stdout","time":8756.625987588,"data":"[muon] step 1300 loss 4.4834 grad 0.80 1471s\n"}
+,{"stream_name":"stdout","time":8863.716209081,"data":"[relu2] step 2300 loss 4.1910 grad 0.49 2813s\n"}
+,{"stream_name":"stdout","time":8869.526903921,"data":"[muon] step 1400 loss 4.3467 grad 0.91 1584s\n"}
+,{"stream_name":"stdout","time":8985.993120521,"data":"[relu2] step 2400 loss 4.1080 grad 0.51 2935s\n"}
+,{"stream_name":"stdout","time":8990.539818979,"data":"[muon] step 1500 loss 4.3254 grad 0.84 1696s\n"}
+,{"stream_name":"stdout","time":9103.340168491,"data":"[muon] step 1600 loss 4.1883 grad 0.72 1809s\n"}
+,{"stream_name":"stdout","time":9117.23628838,"data":"[relu2] step 2500 loss 4.1872 grad 0.48 3057s\n"}
+,{"stream_name":"stdout","time":9216.114675351,"data":"[muon] step 1700 loss 4.2518 grad 0.81 1922s\n"}
+,{"stream_name":"stdout","time":9239.271896673,"data":"[relu2] step 2600 loss 4.1161 grad 0.48 3179s\n"}
+,{"stream_name":"stdout","time":9337.099647772,"data":"[muon] step 1800 loss 4.1894 grad 0.71 2035s\n"}
+,{"stream_name":"stdout","time":9361.749382185,"data":"[relu2] step 2700 loss 4.1151 grad 0.47 3302s\n"}
+,{"stream_name":"stdout","time":9449.993912818,"data":"[muon] step 1900 loss 4.1978 grad 0.73 2148s\n"}
+,{"stream_name":"stdout","time":9492.995311975,"data":"[relu2] step 2800 loss 4.1473 grad 0.47 3424s\n"}
+,{"stream_name":"stdout","time":9570.920326028,"data":"[muon] step 2000 loss 4.2136 grad 0.77 2261s\n"}
+,{"stream_name":"stdout","time":9615.42845339,"data":"[relu2] step 2900 loss 4.1387 grad 0.48 3547s\n"}
+,{"stream_name":"stdout","time":9683.969315039,"data":"[muon] step 2100 loss 4.1857 grad 0.85 2374s\n"}
+,{"stream_name":"stdout","time":9746.461978394,"data":"[relu2] step 3000 loss 4.0492 grad 0.51 3669s\n"}
+,{"stream_name":"stdout","time":9796.939949576,"data":"[muon] step 2200 loss 4.1274 grad 0.79 2487s\n"}
+,{"stream_name":"stdout","time":9862.678292677,"data":"[relu2] {\"name\": \"relu2\", \"params\": 29920512, \"diverged_at\": null, \"steps\": 3051, \"train_tokens\": 99975168, \"train_time_s\": 3729.6054999159915, \"tokens_per_s\": 26815.496368640823, \"peak_memory_mb\": 8006.37255859375, \"device\": \"Tesla T4\", \"torch\": \"2.11.0+cu130\", \"val_loss\": 4.1512353938133995, \"val_ppl\": 63.512414696008825, \"val_tokens\": 1998848, \"test_loss\": 4.161302322246989, \"test_ppl\": 64.15501872684771, \"test_tokens\": 1998848}\n"}
+,{"stream_name":"stdout","time":9918.728037998,"data":"[muon] step 2300 loss 4.1227 grad 0.85 2600s\n"}
+,{"stream_name":"stdout","time":10033.269705024,"data":"[muon] step 2400 loss 4.0445 grad 0.77 2715s\n"}
+,{"stream_name":"stdout","time":10155.96723745,"data":"[muon] step 2500 loss 4.1238 grad 0.76 2829s\n"}
+,{"stream_name":"stdout","time":10270.427556441,"data":"[muon] step 2600 loss 4.0582 grad 0.81 2944s\n"}
+,{"stream_name":"stdout","time":10384.869400306,"data":"[muon] step 2700 loss 4.0513 grad 0.77 3058s\n"}
+,{"stream_name":"stdout","time":10507.50277177,"data":"[muon] step 2800 loss 4.0830 grad 0.84 3173s\n"}
+,{"stream_name":"stdout","time":10621.897897899,"data":"[muon] step 2900 loss 4.0794 grad 0.78 3287s\n"}
+,{"stream_name":"stdout","time":10744.486369223,"data":"[muon] step 3000 loss 3.9812 grad 0.82 3401s\n"}
+,{"stream_name":"stdout","time":10851.817368211,"data":"[muon] {\"name\": \"muon\", \"params\": 29920512, \"diverged_at\": null, \"steps\": 3051, \"train_tokens\": 99975168, \"train_time_s\": 3458.494934572069, \"tokens_per_s\": 28917.481804200732, \"peak_memory_mb\": 7803.77587890625, \"device\": \"Tesla T4\", \"torch\": \"2.11.0+cu130\", \"val_loss\": 4.08848931164038, \"val_ppl\": 59.64971147940132, \"val_tokens\": 1998848, \"test_loss\": 4.099533891091581, \"test_ppl\": 60.31216900544845, \"test_tokens\": 1998848}\n"}
+,{"stream_name":"stderr","time":10854.973983111,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10854.974026367,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10855.189383141,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10855.189409668,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":10855.962662446,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":10856.887528415,"data":"[NbConvertApp] Writing 362685 bytes to __results__.html\n"}
+]

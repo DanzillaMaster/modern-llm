@@ -1,0 +1,36 @@
+{
+ "model": {
+  "vocab_size": 50257,
+  "dim": 384,
+  "n_layers": 6,
+  "n_heads": 6,
+  "max_seq_len": 512,
+  "norm_position": "pre",
+  "norm_type": "layer",
+  "qk_norm": false,
+  "ffn_type": "swiglu",
+  "ffn_hidden": 1024
+ },
+ "train": {
+  "seed": 42,
+  "batch_size": 64,
+  "micro_batch_size": 16,
+  "seq_len": 512,
+  "max_steps": 3051,
+  "optimizer": "adamw",
+  "lr": 0.001,
+  "min_lr_ratio": 0.1,
+  "warmup_steps": 150,
+  "weight_decay": 0.1,
+  "betas": [
+   0.9,
+   0.95
+  ],
+  "muon_momentum": 0.95,
+  "muon_adjust_lr_fn": "match_rms_adamw",
+  "grad_clip": 1.0,
+  "eval_interval": 250,
+  "eval_batches": 20,
+  "diag_interval": 50
+ }
+}

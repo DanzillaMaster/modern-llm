@@ -1,0 +1,18 @@
+{
+ "name": "baseline",
+ "params": 29920512,
+ "diverged_at": null,
+ "steps": 3051,
+ "train_tokens": 99975168,
+ "train_time_s": 3290.3729995689937,
+ "tokens_per_s": 30392.132120593382,
+ "peak_memory_mb": 7844.53857421875,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "val_loss": 4.184459947171758,
+ "val_ppl": 65.65803253403276,
+ "val_tokens": 1998848,
+ "test_loss": 4.195760920399525,
+ "test_ppl": 66.40424069951031,
+ "test_tokens": 1998848
+}
