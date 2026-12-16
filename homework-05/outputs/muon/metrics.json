@@ -1,0 +1,18 @@
+{
+ "name": "muon",
+ "params": 29920512,
+ "diverged_at": null,
+ "steps": 3051,
+ "train_tokens": 99975168,
+ "train_time_s": 3458.494934572069,
+ "tokens_per_s": 28917.481804200732,
+ "peak_memory_mb": 7803.77587890625,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "val_loss": 4.08848931164038,
+ "val_ppl": 59.64971147940132,
+ "val_tokens": 1998848,
+ "test_loss": 4.099533891091581,
+ "test_ppl": 60.31216900544845,
+ "test_tokens": 1998848
+}

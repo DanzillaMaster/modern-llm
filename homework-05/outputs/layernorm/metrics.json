@@ -1,0 +1,18 @@
+{
+ "name": "layernorm",
+ "params": 29925504,
+ "diverged_at": null,
+ "steps": 3051,
+ "train_tokens": 99975168,
+ "train_time_s": 3503.52546123604,
+ "tokens_per_s": 28546.55051558905,
+ "peak_memory_mb": 7689.63330078125,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "val_loss": 4.185699844946627,
+ "val_ppl": 65.73949227291246,
+ "val_tokens": 1998848,
+ "test_loss": 4.196917682397561,
+ "test_ppl": 66.48109904649708,
+ "test_tokens": 1998848
+}

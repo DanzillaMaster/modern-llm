@@ -1,0 +1,18 @@
+{
+ "name": "qk_norm",
+ "params": 29920548,
+ "diverged_at": null,
+ "steps": 3051,
+ "train_tokens": 99975168,
+ "train_time_s": 3527.2102922959916,
+ "tokens_per_s": 28354.238452920377,
+ "peak_memory_mb": 8065.1689453125,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "val_loss": 4.154361369179898,
+ "val_ppl": 63.71126357624138,
+ "val_tokens": 1998848,
+ "test_loss": 4.164726107824044,
+ "test_ppl": 64.3750482066023,
+ "test_tokens": 1998848
+}
