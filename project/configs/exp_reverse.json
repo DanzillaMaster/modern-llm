@@ -1,0 +1,1 @@
+{"reverse": true, "dim": 384, "layers": 6, "heads": 6, "ffn": 1024, "epochs": 0.5, "attn_budget": 12000000}

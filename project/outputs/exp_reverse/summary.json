@@ -1,0 +1,10 @@
+{
+ "params": 10633344,
+ "steps": 1834,
+ "tokens": 52196302,
+ "examples": 251238,
+ "train_seconds": 2139.536492586136,
+ "best_val_em": 0.81,
+ "device": "cuda",
+ "torch": "2.11.0+cu130"
+}

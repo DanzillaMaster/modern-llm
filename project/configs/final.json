@@ -1,0 +1,1 @@
+{"reverse": true, "dim": 384, "layers": 6, "heads": 6, "ffn": 1024, "init": "outputs/reverse_small/model", "seed": 43, "lr": 5e-4, "warmup_steps": 100, "epochs": 0.33}

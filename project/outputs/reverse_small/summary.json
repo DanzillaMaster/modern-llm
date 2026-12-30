@@ -1,0 +1,11 @@
+{
+ "params": 10633344,
+ "steps": 3490,
+ "tokens": 113839562,
+ "examples": 537506,
+ "train_seconds": 10609.052077531815,
+ "best_val_em": 0.835,
+ "device": "mps",
+ "torch": "2.16.0",
+ "note": "stopped by the 3 h cap; the laptop throttled on battery after step 3000"
+}

@@ -1,0 +1,23 @@
+{
+ "dim": 384,
+ "layers": 6,
+ "heads": 6,
+ "ffn": 1024,
+ "lr": 0.0005,
+ "min_lr_ratio": 0.1,
+ "warmup_steps": 100,
+ "weight_decay": 0.1,
+ "clip": 1.0,
+ "batch_tokens": 32768,
+ "max_len": 2048,
+ "epochs": 0.33,
+ "seed": 43,
+ "log_every": 10,
+ "eval_every": 1000,
+ "val_per_cell_during_training": 10,
+ "eval_max_new": 2048,
+ "eval_batch": 200,
+ "reverse": true,
+ "init": "outputs/reverse_small/model",
+ "name": "final"
+}
