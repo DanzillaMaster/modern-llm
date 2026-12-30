@@ -37,3 +37,6 @@ ChatExport/
 # Claude Code: личные настройки и заметки
 **/.claude/settings.local.json
 CLAUDE.local.md
+
+# Сборка ядра Kaggle
+*/build/
