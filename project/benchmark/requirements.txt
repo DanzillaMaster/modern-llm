@@ -1,0 +1,3 @@
+# Verified with Python 3.12, CPU; install the appropriate torch build for CUDA.
+torch==2.14.0
+transformers==5.16.1

@@ -37,3 +37,10 @@ ChatExport/
 # Claude Code: личные настройки и заметки
 **/.claude/settings.local.json
 CLAUDE.local.md
+
+# Сборка ядра Kaggle
+*/build/
+
+# Сданная модель проекта; промежуточные checkpoint в outputs не храним
+!project/model/*.safetensors
+project/outputs/*/model/

@@ -1,0 +1,7 @@
+{
+ "dim": 512, "layers": 8, "heads": 8, "ffn": 1408,
+ "lr": 1e-3, "min_lr_ratio": 0.1, "warmup_steps": 300, "weight_decay": 0.1, "clip": 1.0,
+ "batch_tokens": 32768, "max_len": 2048, "epochs": 1,
+ "seed": 42, "log_every": 10, "eval_every": 1000,
+ "val_per_cell_during_training": 10, "eval_max_new": 2048, "eval_batch": 200
+}

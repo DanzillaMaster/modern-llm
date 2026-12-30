@@ -1,0 +1,33 @@
+[{"stream_name":"stdout","time":21.079088804,"data":"torch 2.11.0+cu130 cuda True\n"}
+,{"stream_name":"stdout","time":21.109237316,"data":"Wed Dec 30 18:54:13 2026       \n"}
+,{"stream_name":"stdout","time":21.109260169,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":21.109266045,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":21.10927118,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":21.109276232,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":21.109281462,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":21.109286792,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":21.109291935,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":21.140723342,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":21.140740897,"data":"| N/A   52C    P8             10W /   70W |       3MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":21.140746265,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":21.140751386,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":21.140756731,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":21.140761705,"data":"| N/A   50C    P8             15W /   70W |       3MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":21.140767056,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":21.140772061,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":21.141551873,"data":"\n"}
+,{"stream_name":"stdout","time":21.141566382,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":21.141571135,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":21.141576308,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":21.141581888,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":21.141587206,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":21.143070144,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":21.143080675,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":126.797200524,"data":"{'train': 500000, 'val': 500, 'val_ood': 500, 'seed': 0}\n"}
+,{"stream_name":"stderr","time":4342.952384934,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4342.952462715,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4343.142771193,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4343.142798108,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4343.866588322,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4344.861627369,"data":"[NbConvertApp] Writing 1339646 bytes to __results__.html\n"}
+]

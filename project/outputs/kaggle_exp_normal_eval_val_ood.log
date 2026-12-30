@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 3316.40it/s]
+{
+ "overall": {
+  "n": 500,
+  "correct": 43,
+  "exact_match": 0.086,
+  "invalid_format": 49,
+  "invalid_format_rate": 0.098,
+  "unfinished": 40,
+  "unfinished_rate": 0.08
+ },
+ "by_operation": {
+  "add": 0.02,
+  "div": 0.36,
+  "mixed": 0.01,
+  "mul": 0.04,
+  "sub": 0.0
+ }
+}
